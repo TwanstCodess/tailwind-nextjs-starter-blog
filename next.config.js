@@ -90,4 +90,4 @@ module.exports = () => {
       return config
     },
   })
-}
+};
